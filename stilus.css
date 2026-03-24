@@ -1,9 +1,13 @@
 * {
     box-sizing: border-box;
 }
+body {
+    
+}
 header {
     border-bottom: 1px solid black;
     padding-bottom: 25px;
+    grid-area: h ;
 }
 h3 {
     font-style: italic;
@@ -12,4 +16,21 @@ footer {
     text-align: center;
     padding: 10px;
     border-top: 1px solid black;
+    grid-area: f;
+}
+article {
+    grid-area: ar ;
+}
+aside {
+    grid-area: as ;
+}
+
+main {
+
+display: grid;
+grid-template-columns: 1fr 2fr;
+grid-template-areas: as ar;
+}
+@media screen (max-width: 800px){
+    
 }
