@@ -1,0 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+header {
+    border-bottom: 1px solid black;
+    padding-bottom: 25px;
+}
+h3 {
+    font-style: italic;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid black;
+}
